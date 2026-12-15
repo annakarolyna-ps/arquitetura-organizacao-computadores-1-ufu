@@ -1,9 +1,7 @@
-#Programa para imprimir um inteiro 
-.data 
-	#idade - vari�vel; .word - tipo da vari�vel; 56 - o valor inteiro armaazenado na mem�ria RAM
-	idade: .word 56
-.text 
-	li $v0, 1 #instru��o para imprimir um inteiro 
-	lw $a0, idade #load word (lw - usado para inteiros) � respons�vel por ir no endere�o onde est� a vari�vel idade pegar o 
-	              # valor nesse endere�o e colocar no registrador a0
-	syscall 
+#Programa para soma de inteiros (add e addi) 
+
+.text
+	li $t0, 75 #Colocando o valor inteiro 75 no registrador $t0
+	li $t1, 25 #Colocando o valor inteiro 25 no registrador $t1
+	add $s0, $t0, $t1 #Fazendo a soma de $t0 + $st1 e armazenando no registrador $s0 
+	addi $s1, $s0, 36 #Fazendo a soma do conteúdo de $s0 com 36 e armazenando no registrador $s1
